@@ -5,9 +5,7 @@ estimates food delivery duration and explores the operational and
 environmental factors associated with delivery performance.
 
 **Live Streamlit App:**
-https://food-delivery-ai-nasrullah.streamlit.app/\
-**GitHub Repository:**
-https://github.com/Mohd-NasrullahSidd1137/Food-Delivery-Time-Prediction
+https://food-delivery-ai-nasrullah.streamlit.app/
 
 ------------------------------------------------------------------------
 
